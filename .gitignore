@@ -1,0 +1,21 @@
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+
+# Local audio recordings and test samples (publish only with permission)
+*.wav
+*.mp3
+*.flac
+
+# Local model artifacts (publish separately after review)
+models/*
+!models/.gitkeep
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
