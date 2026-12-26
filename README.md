@@ -120,6 +120,19 @@ The local Streamlit interface uses a violet/cyan dark theme matching the [portfo
 
 Out-of-training-range values are flagged in the tabular interface. Scores are sigmoid outputs, not calibrated confidence estimates.
 
+### Live application screenshots
+
+<img src="assets/audio-lab.webp" alt="EchoGen Audio Lab running locally with an uploaded recording and waveform" width="100%">
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/audio-descriptors.webp" alt="Real MFCC descriptor extraction in EchoGen"><br><strong>Audio descriptor extraction</strong></td>
+    <td width="50%"><img src="assets/tabular-predictions.webp" alt="Real tabular model prediction output and out-of-range warning"><br><strong>Tabular prediction and CSV export</strong></td>
+  </tr>
+</table>
+
+These screenshots show the locally tested application. No source audio recordings are included in the repository.
+
 ## Quick start
 
 Python 3.11 or 3.12 (64-bit) is recommended. The following commands are for Windows PowerShell.
@@ -127,7 +140,6 @@ Python 3.11 or 3.12 (64-bit) is recommended. The following commands are for Wind
 ```powershell
 git clone https://github.com/SURA-Keelani/EchoGen.git
 cd EchoGen
-git switch refactor/echogen-structure
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe -m streamlit run app/streamlit_app.py
