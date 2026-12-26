@@ -17,3 +17,5 @@ matplotlib==3.10.0
 
 # Web application
 streamlit==1.42.2
+# Keep Arrow compatible with NumPy 1.26 on Windows.
+pyarrow==19.0.1
