@@ -1,0 +1,19 @@
+# Recommended interpreter: Python 3.11 (64-bit).
+# Core tabular pipeline
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.6.1
+joblib==1.4.2
+
+# Deep learning (CPU-compatible Python environment)
+tensorflow==2.18.1
+keras==3.8.0
+
+# Signal analysis and visualizations
+scipy==1.14.1
+librosa==0.10.2.post1
+soundfile==0.12.1
+matplotlib==3.10.0
+
+# Web application
+streamlit==1.42.2
